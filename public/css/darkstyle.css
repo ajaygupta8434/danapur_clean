@@ -1,0 +1,456 @@
+
+/* Default Light Mode is already working with your CSS */
+
+/* 🌙 Dark Mode */
+/* Dark mode headings and paragraphs */
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6 {
+    color: #f5f5f5 !important;   /* light text */
+}
+
+.dark-mode p,
+.dark-mode span,
+.dark-mode li {
+    color: #dcdcdc !important;   /* softer gray */
+}
+
+/* Agar text-muted use ho raha hai */
+.dark-mode .text-muted {
+    color: #aaa !important;      /* halka gray instead of bootstrap's */
+}
+
+
+body.dark-mode {
+  background: #121212;
+  color: #e4e4e4;
+}
+
+body.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+body.dark-mode .card {
+  background: #1e1e1e;
+  color: #f5f5f5;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode a {
+  color: white;
+}
+
+
+
+body.dark-mode .btn {
+  background-color: #22d3ee;
+  color: #000;
+}
+/* Default (Light mode) button */
+.btn.btn-secondary {
+    background-color: #6c757d; /* Bootstrap default */
+    color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Dark Mode ke liye */
+.dark-mode .btn.btn-secondary {
+    background-color: #2d2d2d;  /* Dark background */
+    color: #f5f5f5;            /* Light text */
+    border: 1px solid #555;    /* Subtle border */
+}
+
+.dark-mode .btn.btn-secondary:hover {
+    background-color: #444; /* Thoda aur light dark */
+    color: #fff;
+}
+/* Light mode default Bootstrap */
+.btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+/* Dark mode styling */
+.dark-mode .btn-outline-primary {
+    color: #66b2ff;          /* halka blue text */
+    border-color: #66b2ff;   /* halka blue border */
+}
+
+.dark-mode .btn-outline-primary:hover {
+    background-color: #66b2ff;
+    color: #000;             /* dark text for contrast */
+}
+
+/* Dark mode (agar hero dark ho) */
+.dark-mode .my-btn {
+    background: linear-gradient(135deg, #66b2ff, #3399ff);
+    color: #000;
+    box-shadow: 0 4px 12px rgba(255,255,255,0.2);
+}
+
+.dark-mode .my-btn:hover {
+    background: linear-gradient(135deg, #3399ff, #007bff);
+    color: #fff;
+}
+
+
+
+/* ---------------------- */
+/* Dark Mode Styles       */
+/* ---------------------- */
+.dark-mode .plan-card {
+    background: #1e1e2f;       /* dark navy card */
+    color: #eaeaea;            /* light text */
+    box-shadow: 0 4px 15px rgba(255,255,255,0.05);
+    border: 1px solid #2c2c3d;
+}
+
+.dark-mode .plan-card h3 {
+    color: #66b2ff;
+}
+
+.dark-mode .plan-card .price {
+    color: #4da6ff;
+}
+
+.dark-mode .plan-card .features li {
+    color: #ccc;
+}
+
+.dark-mode .plan-card.popular {
+    border: 2px solid #66b2ff;
+    background: #25253a;
+}
+
+/* Badge in Popular Plan */
+.plan-card .badge {
+    background: #0d6efd;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border-radius: 20px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
+
+.dark-mode .plan-card .badge {
+    background: #66b2ff;
+    color: #000;
+}
+
+
+/* 🌙 Dark Mode Navbar */
+.dark-mode .navbar {
+    background-color: #1e1e2e !important; /* dark background */
+    border-bottom: 1px solid #2c2c3c;
+}
+
+/* Navbar links */
+.dark-mode .navbar .nav-link {
+    color: #f1f1f1 !important;  /* light text */
+    transition: color 0.3s ease;
+}
+
+/* Hover / Active state */
+.dark-mode .navbar .nav-link:hover,
+.dark-mode .navbar .nav-link.active {
+    color: #ffd700 !important;  /* yellow/golden on hover */
+}
+
+/* Dropdown menu */
+.dark-mode .dropdown-menu {
+    background-color: #2a2a3a;
+    border: 1px solid #444;
+}
+
+.dark-mode .dropdown-menu .dropdown-item {
+    color: #f1f1f1;
+}
+
+.dark-mode .dropdown-menu .dropdown-item:hover {
+    background-color: #444;
+    color: #ffd700;
+}
+
+/* Dark mode button itself */
+.dark-mode #modeToggle {
+    background-color: #444;
+    color: #fff;
+    border-color: #666;
+}
+
+.dark-mode #modeToggle:hover {
+    background-color: #555;
+    color: #ffd700;
+}
+
+
+
+/* 🌙 Dark Mode */
+.dark-mode footer {
+    background: #1a1a2e; /* dark navy background */
+    color: #eaeaea;
+}
+
+.dark-mode footer h2 {
+    color: #66b2ff;
+}
+
+.dark-mode footer p {
+    color: #ccc;
+}
+
+.dark-mode footer ul li a {
+    color: #ddd;
+}
+
+.dark-mode footer ul li a:hover {
+    color: #66b2ff;
+}
+
+.dark-mode footer .socila-icon li a {
+    color: #ccc;
+}
+
+.dark-mode footer .socila-icon li a:hover {
+    color: #66b2ff;
+}
+
+/* Copyright section */
+.copyright {
+    background: #0d6efd;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+/* Dark mode copyright */
+.dark-mode .copyright {
+    background: #111827;
+    color: #bbb;
+}
+
+/* 🌙 check log in and login form*/
+/* 🌙 Dark Mode */
+.dark-mode #loginAlertOverlay {
+    background: rgba(0,0,0,0.8); /* thoda darker overlay */
+}
+
+.dark-mode #loginAlertOverlay .alert-box {
+    background: #1e1e2f;      /* dark background */
+    color: #f1f1f1;           /* light text */
+    border: 1px solid #333;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+.dark-mode #loginAlertOverlay .alert-box h5 {
+    color: #f5f5f5;
+}
+.dark-mode .modal-content {
+    background: #1e1e2f;      /* dark background */
+    color: #f1f1f1;           /* light text */
+    border: 1px solid #333;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+.dark-mode .modal-content h5,
+.dark-mode .modal-content label {
+    color: #f5f5f5;
+}
+
+.dark-mode .modal-content input.form-control {
+    background: #2a2a3a;
+    color: #eaeaea;
+    border: 1px solid #444;
+}
+
+.dark-mode .modal-content input.form-control::placeholder {
+    color: #aaa;
+}
+
+/* Signup link inside modal */
+.dark-mode .modal-content .signup p {
+    color: #ccc;
+}
+
+.dark-mode .modal-content .signup a {
+    color: #66b2ff;
+}
+
+.dark-mode .modal-content .signup a:hover {
+    color: #3399ff;
+}
+
+/*css for sigp page */
+/* 🌙 Dark Mode Wrapper */
+.dark-mode form,
+.dark-mode .modal-content {
+    background: #1c1c1e !important;   /* Apple style dark grey */
+    color: #e5e5e7 !important;
+    border-radius: 12px;
+    border: 1px solid #2a2a2d;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    transition: all 0.3s ease;
+    padding: 15px;
+}
+
+/* Inputs */
+.dark-mode .form-control {
+    background: #2c2c2e;
+    color: #f5f5f7;
+    border: 1px solid #3a3a3c;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #888; /* subtle placeholder */
+}
+
+.dark-mode .form-control:focus {
+    background: #2f2f31;
+    border-color: #66b2ff;
+    box-shadow: 0 0 0 4px rgba(102,178,255,0.2);
+    color: #fff;
+}
+
+/* Labels */
+.dark-mode .form-label {
+    color: #bbb !important;
+    font-weight: 500;
+}
+
+/* Buttons inside modal */
+.dark-mode .modal-content .btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.dark-mode .modal-content .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(102,178,255,0.3);
+}
+
+/* Modal Header */
+.dark-mode .modal-content h5 {
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Error alerts */
+.dark-mode .alert-danger {
+    background: #3b1214;
+    color: #f8d7da;
+    border: 1px solid #842029;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+/* Links inside form */
+.dark-mode .signup p,
+.dark-mode .signup a {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.dark-mode .signup a:hover {
+    color: #66b2ff;
+    text-decoration: underline;
+}
+
+/*css for booking page*/
+
+/* Hero section: image untouched */
+.dark-mode .hero-section {
+    background-color: transparent !important;
+}
+
+/* Other sections: dark background */
+.dark-mode section:not(.hero-section) {
+    background-color: #1e1e1e !important;
+}
+
+/* Cards & Reviews */
+.dark-mode .reviews .bg-white,
+.dark-mode .card {
+    background-color: #2a2a2a !important;
+    color: #f1f1f1 !important;
+    border: 1px solid #333;
+}
+
+/* Stars */
+.dark-mode .stars .star.filled {
+    color: #ffd700;
+}
+.dark-mode .stars .star {
+    color: #555;
+}
+
+/* Booking Form */
+.dark-mode form,
+.dark-mode .form-control,
+.dark-mode textarea,
+.dark-mode select {
+    background-color: #2a2a2a !important;
+    color: #f1f1f1 !important;
+    border: 1px solid #555 !important;
+}
+.dark-mode .form-label {
+    color: #f1f1f1;
+}
+
+/* Buttons */
+.dark-mode .btn-primary {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+}
+.dark-mode .btn-secondary {
+    background-color: #6c757d !important;
+    border-color: #6c757d !important;
+}
+.dark-mode .btn-success {
+    background-color: #198754 !important;
+    border-color: #198754 !important;
+}
+
+/* Modal */
+.dark-mode .modal-content {
+    background-color: #2a2a2a;
+    color: #f1f1f1;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+/* List Group inside Modal */
+.dark-mode .list-group-item {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+    border: 1px solid #333;
+}
+
+/* Smooth transitions */
+.dark-mode *,
+.dark-mode .card,
+.dark-mode form,
+.dark-mode .reviews .bg-white,
+.dark-mode .modal-content {
+    transition: background-color 0.3s, color 0.3s;
+}
